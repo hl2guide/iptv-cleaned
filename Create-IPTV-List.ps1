@@ -1,9 +1,14 @@
+# Ref: https://github.com/iptv-org/iptv
+# Source: https://github.com/iptv-org/iptv/blob/master/docs/en/playlists.md
+# ENGLISH ONLY CATEGORY
 $uri = "https://iptv-org.github.io/iptv/languages/eng.m3u"
 
+# Requests the URI and gets the content
 $resp = Invoke-WebRequest -Uri $uri -UseBasicParsing
 $raw = [System.Text.Encoding]::UTF8.GetString($resp.Content)
 $lines = ($raw -split "`n") | Where-Object { $_.Trim() -ne "" }
 
+# Exclusions to use as filters
 $exclude = @("fart")
 
 $filtered = @()
@@ -18,4 +23,5 @@ for ($i = 0; $i -lt $lines.Count; $i++) {
 }
 $filtered = @("#EXTM3U") + $filtered
 
+# Saves the M3U file
 [System.IO.File]::WriteAllLines("iptv-cleaned.m3u", $filtered, [System.Text.UTF8Encoding]::new($false))   
