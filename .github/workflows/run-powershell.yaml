@@ -1,0 +1,11 @@
+name: Run PowerShell Script
+on: push
+
+jobs:
+  ps-job:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run script
+        shell: pwsh
+        run: ./Create-IPTV-List.ps1
