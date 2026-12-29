@@ -1,4 +1,4 @@
-name: Run PowerShell Script
+name: Update IPTV List - Run PowerShell Script
 on:
   workflow_dispatch:
   schedule:
