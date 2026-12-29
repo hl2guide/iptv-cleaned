@@ -9,7 +9,13 @@ $raw = [System.Text.Encoding]::UTF8.GetString($resp.Content)
 $lines = ($raw -split "`n") | Where-Object { $_.Trim() -ne "" }
 
 # Exclusions to use as filters
-$exclude = @("fart")
+$exclude = @(
+"Religious",
+";Kids",
+"(720p)",
+"(576p)",
+"(240p)"
+)
 
 $filtered = @()
 for ($i = 0; $i -lt $lines.Count; $i++) {
