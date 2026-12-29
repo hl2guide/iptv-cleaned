@@ -14,7 +14,31 @@ $exclude = @(
 ";Kids",
 "(720p)",
 "(576p)",
-"(240p)"
+"(406p)",
+"(240p)",
+" NO",
+" DK",
+"Africa",
+"Afro",
+"Al ",
+"Alb ",
+" Romania",
+"Belarus",
+"Bloomberg",
+" Radio",
+"(Uganda)",
+"CAN TV",
+"CBS ",
+"CCTV-",
+"(Singapore)",
+"CNN",
+"(Cameroon)",
+"Cypress ",
+"Dating Naked ",
+"Legislative",
+"Dijlah ",
+"(Bulgaria)",
+"group-title=\`"Kids`""
 )
 
 $filtered = @()
