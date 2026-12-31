@@ -2,7 +2,7 @@ name: Update IPTV List - Run PowerShell Script
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13 */3 * * *'
+    - cron: '13 */16 * * *'
 
 jobs:
   ps-job:
