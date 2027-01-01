@@ -163,7 +163,9 @@ $exclude = @(
 "Indonesia",
 "L Word",
 "Vevo",
-"Taiwan"
+"Taiwan",
+"(Israel)",
+"Turkiye"
 )
 
 $filtered = @()
